@@ -1,5 +1,3 @@
-# Add-on Endpoints
-
 ## Output format 1
 
 **Open movie:** 
